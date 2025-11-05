@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kashmir Glass Cleaning | Srinagar Window & Glass Cleaners</title>
+  <meta name="description" content="Professional glass & window cleaning company in Srinagar, Kashmir. Streak-free results for homes, offices, and storefronts. Call 6005818763 for a free quote.">
+  <link rel="canonical" href="https://www.example.com/">
+  <meta name="format-detection" content="telephone=yes">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Kashmir Glass Cleaning — Srinagar">
+  <meta property="og:description" content="Fast, streak-free window and glass cleaning across Srinagar. Call or WhatsApp 6005818763.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Favicons (replace with your own) -->
+  <link rel="icon" href="/favicon.ico">
+
+  <style>
+    :root{
+      --bg:#f8f9fa;      /* soft off-white */
+      --text:#1c1c1c;    /* deep charcoal */
+      --brand:#2b6cb0;   /* timeless navy-blue */
+      --brand-2:#2c5282; /* deeper accent */
+      --muted:#4a5568;   /* muted slate */
+      --paper:#ffffff;
+      --ring: 0 0 0 4px rgba(43,108,176,.12);
+    }
+    html{scroll-behavior:smooth}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;line-height:1.6;color:var(--text);background:var(--bg)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    /* Header */
+    header{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid #e6eef7;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--brand)}
+    .brand svg{width:36px;height:36px}
+    .nav a.btn{display:inline-block;padding:10px 14px;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;border:1px solid var(--brand-2)}
+    .nav a.btn:hover{background:var(--brand-2)}
+    .menu{display:flex;gap:18px;align-items:center}
+    .menu a{color:var(--text);font-weight:600}
+    .hamb{display:none}
+
+    /* Hero */
+    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#eaf4ff 0%,#f8f9fa 100%)}
+    .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:56px 0}
+    .badge{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border:1px solid #dbeafc;border-radius:999px;background:#f4f9ff;color:var(--brand);font-weight:600;font-size:13px}
+    h1{font-size:clamp(28px,3.6vw,48px);line-height:1.15;margin:12px 0;color:var(--brand-2)}
+    .lead{font-size:clamp(16px,1.6vw,20px);color:var(--muted);margin-bottom:20px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:1px solid var(--brand);background:var(--brand);color:#fff;font-weight:700}
+    .btn.outline{background:#fff;color:var(--brand);border:1px solid #dbeafc}
+    .trust{display:flex;gap:18px;align-items:center;margin-top:18px;color:var(--muted);font-size:14px}
+    .glass-card{position:relative;isolation:isolate;background:linear-gradient(180deg, #ffffff 0%, #f4f9ff 100%);border:1px solid #e6eef7;border-radius:20px;padding:22px;box-shadow:0 10px 30px rgba(44,82,130,.06)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .stat{background:#fff;border:1px solid #e6eef7;border-radius:14px;padding:14px;text-align:center}
+
+    /* Sections */
+    section{padding:40px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e6eef7;border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(32,41,54,.04)}
+    .card h3{margin:8px 0 6px;color:var(--brand-2)}
+    .pill{display:inline-block;background:#f4f9ff;border:1px solid #dbeafc;color:var(--text);padding:4px 10px;border-radius:999px;font-size:12px;margin-right:6px;margin-bottom:6px}
+
+    /* FAQ */
+    details{background:#fff;border:1px solid #e6eef7;border-radius:12px;padding:12px}
+    details+details{margin-top:10px}
+    summary{font-weight:700;cursor:pointer}
+
+    /* Footer */
+    footer{background:#0f1724;color:#dbe6f5;padding:40px 0}
+    footer a{color:#cfe5ff}
+    .footgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+    .copyright{border-top:1px solid rgba(255,255,255,.06);margin-top:16px;padding-top:16px;color:#9aa6b8;font-size:14px}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero .wrap{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(3,1fr)}
+    }
+    @media (max-width: 720px){
+      .menu{display:none}
+      .hamb{display:inline-flex}
+      .stats{grid-template-columns:1fr 1fr}
+    }
+  </style>
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "additionalType": "https://schema.org/CleaningService",
+    "name": "Kashmir Glass Cleaning",
+    "image": "https://www.example.com/og-image.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bachi Darwaza, Makhdoom Sahib",
+      "addressLocality": "Srinagar",
+      "postalCode": "190003",
+      "addressRegion": "Jammu & Kashmir",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91 6005818763",
+    "email": "glasscomp@company.com",
+    "areaServed": ["Srinagar", "Kashmir"],
+    "url": "https://www.example.com/",
+    "description": "Professional glass & window cleaning for homes, offices and storefronts across Srinagar, Kashmir.",
+    "priceRange": "₹₹"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav" aria-label="Primary">
+      <a href="#top" class="brand" aria-label="Kashmir Glass Cleaning home">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b6cb0"/><stop offset="1" stop-color="#2c5282"/></linearGradient></defs><rect x="8" y="8" width="48" height="48" rx="10" stroke="url(#g)" stroke-width="3"/><path d="M18 40 L46 18" stroke="#2b6cb0" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Kashmir Glass Cleaning</span>
+      </a>
+      <nav class="menu" role="navigation">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#areas">Service Area</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn hamb" aria-label="Open contact">Get Quote</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="badge">✅ Streak-free • 🧼 Safe • ⚡ Fast</span>
+          <h1>Crystal-clear glass cleaning in Srinagar</h1>
+          <p class="lead">Reliable, insured, and detail-obsessed window & glass cleaners serving homes, offices, and storefronts across Kashmir.</p>
+          <div class="cta">
+            <a class="btn" href="tel:+916005818763" aria-label="Call 6005818763">Call 6005818763</a>
+            <a class="btn outline" href="https://wa.me/916005818763" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+            <a class="btn outline" href="mailto:glasscomp@company.com?subject=Quote%20Request%20–%20Kashmir%20Glass%20Cleaning" aria-label="Email us">Email</a>
+          </div>
+          <div class="trust" aria-label="Trust badges">
+            <span>• Eco-friendly solutions</span>
+            <span>• Trained local team</span>
+            <span>• Flexible scheduling</span>
+          </div>
+        </div>
+        <div class="glass-card" aria-label="Quick stats">
+          <strong>What we do</strong>
+          <ul>
+            <li>Exterior & interior window cleaning</li>
+            <li>Glass facades & storefronts</li>
+            <li>Hard-water stain removal</li>
+            <li>Skylights, mirrors & partitions</li>
+          </ul>
+          <div class="stats" aria-hidden="true">
+            <div class="stat"><div style="font-weight:800;font-size:22px">24–48h</div><div>Typical turnaround</div></div>
+            <div class="stat"><div style="font-weight:800;font-size:22px">100%</div><div>Satisfaction focus</div></div>
+            <div class="stat"><div style="font-weight:800;font-size:22px">Eco</div><div>Safe solutions</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid-3" role="list">
+          <article class="card" role="listitem">
+            <h3>Residential Windows</h3>
+            <p>Crystal-clear panes, frames and sills with safe ladders and drop-cloth protection.</p>
+            <div>
+              <span class="pill">Inside & outside</span><span class="pill">Screens</span><span class="pill">Mirrors</span>
+            </div>
+          </article>
+          <article class="card" role="listitem">
+            <h3>Commercial & Facades</h3>
+            <p>Storefronts, offices and glass facades serviced off-hours to avoid disruption.</p>
+            <div>
+              <span class="pill">Maintenance plans</span><span class="pill">Safety trained</span>
+            </div>
+          </article>
+          <article class="card" role="listitem">
+            <h3>Stain & Spot Removal</h3>
+            <p>Hard-water, mineral and construction debris removal without scratching glass.</p>
+            <div>
+              <span class="pill">Mineral deposits</span><span class="pill">Post-construction</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section id="why">
+      <div class="container">
+        <h2>Why choose us</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Local & reliable</h3><p>Based in Srinagar with fast response across the city and nearby areas.</p></div>
+          <div class="card"><h3>Safe & insured</h3><p>Professionally trained team, PPE, and careful work at heights.</p></div>
+          <div class="card"><h3>Transparent pricing</h3><p>Clear, fair quotes—no surprises. Photos or a quick site visit for accuracy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section id="areas">
+      <div class="container">
+        <h2>Service Area</h2>
+        <p>We cover Srinagar city and nearby neighborhoods: Nowhatta, Rajouri Kadal, Lal Chowk, Dalgate, Bemina, Hyderpora, and more across Kashmir.</p>
+        <p><strong>Address:</strong> Bachi Darwaza, Makhdoom Sahib, Srinagar, 190003</p>
+        <p><a id="mapLink" href="https://maps.google.com/?q=Bachi+Darwaza,+Makhdoom+Sahib,+Srinagar+190003" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        <div id="mapHost" style="margin-top:10px"></div>
+        <button id="loadMap" class="btn outline" aria-label="Load map">Preview Map</button>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details>
+          <summary>How do I get a quote?</summary>
+          <p>Send photos of the glass or tell us the approx. number of panes and floors. We respond quickly with a price estimate.</p>
+        </details>
+        <details>
+          <summary>Do you work on weekends?</summary>
+          <p>Yes—subject to availability. We also offer early morning or late evening slots for commercial sites.</p>
+        </details>
+        <details>
+          <summary>What products do you use?</summary>
+          <p>Professional, glass-safe, eco-friendly solutions that leave a streak-free finish.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact & Quotes</h2>
+        <div class="grid-3" style="grid-template-columns:1.2fr .8fr .8fr">
+          <div class="card">
+            <form onsubmit="mailtoSubmit(event)" aria-label="Contact form">
+              <label for="name">Name</label>
+              <input id="name" name="name" required placeholder="Your name" style="width:100%;padding:10px;border:1px solid #dbeafc;border-radius:10px;margin:6px 0">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" inputmode="tel" placeholder="Your phone" style="width:100%;padding:10px;border:1px solid #dbeafc;border-radius:10px;margin:6px 0">
+              <label for="msg">Message</label>
+              <textarea id="msg" name="message" rows="4" placeholder="Tell us what you need cleaned" style="width:100%;padding:10px;border:1px solid #dbeafc;border-radius:10px;margin:6px 0"></textarea>
+              <button class="btn" type="submit">Request Quote</button>
+              <p style="font-size:12px;color:var(--muted);margin-top:8px">Or reach us directly: <a href="tel:+916005818763">+91 6005818763</a> • <a href="mailto:glasscomp@company.com">glasscomp@company.com</a></p>
+            </form>
+          </div>
+          <div class="card">
+            <h3>Call or WhatsApp</h3>
+            <p><a class="btn" href="tel:+916005818763">Call 6005818763</a></p>
+            <p><a class="btn outline" href="https://wa.me/916005818763" target="_blank" rel="noopener">Open WhatsApp</a></p>
+          </div>
+          <div class="card">
+            <h3>Email</h3>
+            <p>Send details or photos and we’ll reply with an estimate.</p>
+            <p><a class="btn outline" href="mailto:glasscomp@company.com?subject=Quote%20Request%20–%20Kashmir%20Glass%20Cleaning">Email Us</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footgrid">
+      <div>
+        <div class="brand" style="color:#cfe5ff">
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b6cb0"/><stop offset="1" stop-color="#2c5282"/></linearGradient></defs><rect x="8" y="8" width="48" height="48" rx="10" stroke="url(#g2)" stroke-width="3"/><path d="M18 40 L46 18" stroke="#2b6cb0" stroke-width="3" stroke-linecap="round"/></svg>
+          <span>Kashmir Glass Cleaning</span>
+        </div>
+        <p style="margin:6px 0 0">Bachi Darwaza, Makhdoom Sahib, Srinagar, 190003</p>
+        <p style="margin:6px 0">Phone: <a href="tel:+916005818763">+91 6005818763</a> • Email: <a href="mailto:glasscomp@company.com">glasscomp@company.com</a></p>
+      </div>
+      <div>
+        <p><strong>Quick Links</strong></p>
+        <p><a href="#services">Services</a> · <a href="#why">Why Us</a> · <a href="#areas">Service Area</a> · <a href="#faq">FAQ</a> · <a href="#contact">Contact</a></p>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> Kashmir Glass Cleaning. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Lightweight enhancements only (kept minimal for speed)
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function mailtoSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const message = document.getElementById('msg').value.trim();
+      const subject = encodeURIComponent('Quote Request – ' + (name || 'Website'));
+      const body = encodeURIComponent(`Name: ${name}
+Phone: ${phone}
+
+Message:
+${message}`);
+      window.location.href = `mailto:glasscomp@company.com?subject=${subject}&body=${body}`;
+    }
+
+    // Lazy map embed to keep initial load fast
+    const loadBtn = document.getElementById('loadMap');
+    const host = document.getElementById('mapHost');
+    if(loadBtn){
+      loadBtn.addEventListener('click', ()=>{
+        const iframe = document.createElement('iframe');
+        iframe.setAttribute('title','Map of Kashmir Glass Cleaning');
+        iframe.loading = 'lazy';
+        iframe.referrerPolicy = 'no-referrer-when-downgrade';
+        iframe.style.width = '100%';
+        iframe.style.height = '320px';
+        iframe.style.border = '1px solid #e6eef7';
+        iframe.style.borderRadius = '12px';
+        iframe.src = 'https://www.google.com/maps?q=Bachi+Darwaza,+Makhdoom+Sahib,+Srinagar+190003&output=embed';
+        host.innerHTML = '';
+        host.appendChild(iframe);
+        loadBtn.remove();
+      });
+    }
+  </script>
+
+  <!-- Performance tips: host on a fast static host, enable brotli/gzip, and cache for 1y with immutable; inline CSS kept small for minimal requests. -->
+</body>
+</html>
